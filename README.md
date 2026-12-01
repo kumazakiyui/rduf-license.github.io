@@ -9,6 +9,7 @@
 | 部会について（トップ） | `index.md` | 部会の概要と主な活動 |
 | ガイドライン | `guideline.md` | ガイドラインの概要、5つの質問、本文・関連資料、引用方法 |
 | 利用事例 | `cases.html` ＋ `_data/cases.yml` | ガイドラインの利用・被言及事例（区分別） |
+| FAQ | `faq.html` ＋ `_data/faq.yml` | 研究データの共有・公開に関するFAQ（回答のない質問は「回答準備中」に表示） |
 | 成果・発表 | `outputs.md` | メンバーの論文・発表、RDUF での報告資料 |
 
 ## 利用事例の追加・修正
@@ -28,20 +29,22 @@
 
 区分を増やすときは `id`（ページ内リンク用の英字）、`name`、`items` を持つブロックを追加します。最終確認日は `_config.yml` の `cases_checked` を更新してください。
 
-## 公開手順
+## FAQ の追加・修正
 
-1. GitHub の `rduf-license` 組織に、リポジトリ `rduf-license.github.io` を作成します（Public）。
-2. このフォルダの内容を push します。
+`_data/faq.yml` を編集します。`answer` が空（`""`）の質問は「回答準備中」に並び、回答を書き込むと Q&A として表示されます。
 
-   ```sh
-   git remote add origin https://github.com/rduf-license/rduf-license.github.io.git
-   git push -u origin main
-   ```
+```yaml
+- num: 7
+  question: "質問文"
+  answer: |
+    回答本文（行頭を 4 文字下げる）
+```
 
-3. リポジトリの **Settings → Pages** で、Source を「Deploy from a branch」、Branch を `main` / `/ (root)` にします。
-4. 数分後に https://rduf-license.github.io/ で公開されます。
+## 公開について
 
-別名のリポジトリ（例: `rduf-license/website`）で公開する場合は、`_config.yml` の `baseurl` を `"/website"` に、`repository` を `rduf-license/website` に変更してください。URL は `https://rduf-license.github.io/website/` になります。
+このリポジトリは GitHub Pages で https://rduf-license.github.io/ として公開されています（`main` ブランチ / `/ (root)`）。`main` にコミットすると数分でサイトに反映されます。GitHub の画面上でファイルを編集してコミットするだけで更新できます。
+
+別名のリポジトリ（例: `rduf-license/website`）に移す場合は、`_config.yml` の `baseurl` を `"/website"` に、`repository` を `rduf-license/website` に変更してください。
 
 ## ローカルでの確認
 
