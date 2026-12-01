@@ -1,0 +1,184 @@
+# 「研究データの公開・利用条件指定ガイドライン」の利用・被言及事例
+#
+# 項目の書き方
+#   org:    機関・団体名（論文の場合は著者名）
+#   title:  文書名・ページ名
+#   date:   発行・改訂年月（不明なら省略）
+#   where:  ガイドラインを参照・利用している箇所や使われ方
+#   url:    リンク先
+#   note:   補足（任意）
+#   added:  一覧に加えた時期。"2025-02" = 2025年2月の部会メモ、"2026-11" = 2026年11月の追加調査
+#   weak:   true にすると「言及のみ」の目印を表示（利用事例としては弱いもの）
+#
+# 新しい事例は該当する区分の items に追記してください。
+
+- id: government
+  name: 国・政府機関
+  items:
+    - org: 内閣府 科学技術・イノベーション推進事務局
+      title: 公的資金による研究データの管理・利活用に関するメタデータ説明書 第1.0版
+      date: 2024年7月
+      where: 「11. 管理対象データの利活用・提供方針」の記載にあたっての参考資料
+      url: https://www8.cao.go.jp/cstp/metadatainstructions.pdf
+      added: "2025-02"
+    - org: 内閣府 科学技術・イノベーション推進事務局
+      title: ムーンショット型研究開発制度におけるメタデータ説明書 第3.1版
+      date: 2024年7月
+      where: 「11. 管理対象データの利活用・提供方針」の記載にあたっての参考資料
+      url: https://www8.cao.go.jp/cstp/ms_metadatainstructions.pdf
+      added: "2025-02"
+
+- id: international
+  name: 国際機関
+  items:
+    - org: OECD
+      title: Access to Public Research Data Toolkit — RDUF Guidelines for Specifying Conditions of Use in Research Data Publishing
+      date: 2025年4月
+      where: 研究データへのアクセスに関する各国の取組を集めたツールキットに、日本の事例として掲載。権利・ライセンス情報の明示を支援する指針として紹介され、J-STAGE Data のデータポリシーで参照されていることにも触れている
+      url: https://www.oecd.org/en/publications/access-to-public-research-data-toolkit_a12e8998-en/rduf-guidelines-for-specifying-conditions-of-use-in-research-data-publishing_5ea1e64c-en.html
+      added: "2026-11"
+
+- id: societies
+  name: 学協会・関係団体・学術プラットフォーム
+  items:
+    - org: 人工知能学会
+      title: 人工知能学会 論文誌 原稿執筆案内
+      date: 2024年11月改定
+      where: 論文誌の原稿執筆案内（データ公開に関する記載）
+      url: https://www.ai-gakkai.or.jp/pdf/journal/how_to_paper_20241101.pdf
+      added: "2025-02"
+    - org: 情報科学技術協会（INFOSTA）
+      title: 「情報の科学と技術」データ共有・公開ポリシー
+      date: 2021年7月
+      where: 会誌のデータ共有・公開ポリシー
+      url: https://www.infosta.or.jp/wp/wp-content/uploads/2021/07/jkg_datapolicy_ver1.pdf
+      added: "2025-02"
+    - org: 大学ICT推進協議会（AXIES）
+      title: 大学における研究データポリシー策定のためのガイドライン
+      date: 2021年7月
+      where: 大学が研究データポリシーを策定する際の参考資料
+      url: https://rdm.axies.jp/_media/sites/14/2021/07/urdp-guideline.pdf
+      added: "2025-02"
+    - org: 科学技術振興機構（JST）
+      title: J-STAGE Data データポリシー（利用機関向け）
+      date: 2020年3月制定、2021年9月改訂
+      where: 「3. 適用」でガイドライン（ver.1.0）を挙げている
+      url: https://www.jstage.jst.go.jp/static/files/ja/pub_JstageData_policy_for_menbers.pdf
+      note: JaLC の講演資料（JOSS2023）でも、J-STAGE Data のデータポリシーがガイドラインを参考にしたと説明されている
+      added: "2026-11"
+    - org: オープンアクセスリポジトリ推進協会（JPCOAR）研究データ作業部会
+      title: 機関リポジトリへの研究データ登録ガイドライン Ver. 1.0
+      date: 2025年9月
+      where: 「II. 事前知識」の「2-1. 研究データの定義」で、根拠データ・ソースデータ・派生データといった研究データの範囲の説明に引用
+      url: https://jpcoar.org/system/wp-content/uploads/2025/09/research_data_registration_guideline.pdf
+      added: "2026-11"
+
+- id: university-policy
+  name: 大学（ポリシー・ガイドライン）
+  items:
+    - org: 慶應義塾大学
+      title: 慶應義塾学術（研究）データ公開ガイドライン ver.1.2
+      date: 2024年2月
+      where: 「2. 研究データの公開・利用条件指定フロー」の全体フロー図を、ガイドラインをもとに作成
+      url: https://www.research.keio.ac.jp/rdm/files/Keio%20Data%20Disclosure%20Guidelines%20Ver1.2.pdf
+      added: "2025-02"
+    - org: 信州大学
+      title: 信州大学研究データ管理・公開ポリシーに関する解説
+      date: 2023年2月
+      where: ポリシーの解説文書
+      url: https://www.shinshu-u.ac.jp/institution/library/docs/ShinshuUniversityResearchDataPolicyAnnotation.pdf
+      added: "2025-02"
+    - org: 名古屋大学
+      title: 名古屋大学 研究データ管理・公開・利活用ガイドライン
+      where: 「4.2.2 研究データの公開・非公開の決定にあたり考慮する点」の表3で、研究分野・研究コミュニティの慣習による公開制限の例の出典として引用
+      url: https://rdm.nagoya-u.ac.jp/html/research-data-guidelines/
+      added: "2026-11"
+
+- id: university-guide
+  name: 大学（研究者向け案内・教材）
+  items:
+    - org: 北海道大学附属図書館
+      title: 研究支援情報 ＞ 研究データの公開と管理
+      where: 「データリポジトリを選ぶ際の留意事項」の参考資料、および「研究データ管理・公開の参考情報」
+      url: https://www.lib.hokudai.ac.jp/support/research_data/
+      added: "2025-02"
+    - org: 同志社大学
+      title: 研究・産官学連携 ＞ 研究データ管理・公開 ＞ 関連情報
+      where: 研究データ管理・公開に関連する教材等として紹介
+      url: https://rd.doshisha.ac.jp/rd/inside/rdm/related_information.html
+      added: "2025-02"
+    - org: 京都大学図書館機構
+      title: 研究データ（論文の根拠データ）をDOI付きでKURENAIに公開する
+      where: 研究データの公開支援ページ
+      url: https://www.kulib.kyoto-u.ac.jp/researchdata/1395273
+      added: "2025-02"
+    - org: 大阪大学
+      title: オープンサイエンス時代における研究データマネジメントの基礎について学ぶ
+      where: 研究データマネジメントの教材
+      url: https://hdl.handle.net/11094/93345
+      added: "2025-02"
+    - org: 大阪大学附属図書館
+      title: 大阪大学学術情報庫 OUKA 研究データ登録時の「公開データの利用条件について」
+      where: 研究データ登録フォームで選べる利用条件の選択肢を、ガイドラインにもとづいて設定
+      url: https://ir.library.osaka-u.ac.jp/portal/doc/researchdata_termsofuse.pdf
+      added: "2026-11"
+    - org: 東京大学
+      title: UTokyo Open Science Portal ＞ 5.2 研究データ公開における注意点
+      where: 研究データに著作権がない、または判断が難しい場合のライセンス付与の参考として紹介
+      url: https://sites.google.com/g.ecc.u-tokyo.ac.jp/osp/more/oah-j/5-2
+      added: "2026-11"
+    - org: 東京外国語大学（研究協力課・学術情報課）
+      title: 研究データのライセンス
+      date: 2025年3月
+      where: ライセンスの付与方法の参考として紹介（あわせて RDUF の「ライセンスの整理表」も紹介）
+      url: https://wp.tufs.ac.jp/data_support/wp-content/uploads/sites/24/2025/03/02bc70a65691a2ec9123307a81421bcd.pdf
+      added: "2026-11"
+    - org: 愛媛大学図書館
+      title: 研究データの管理・保存・公開 ＞ ライセンス
+      where: 研究データが著作物でない、または判断が難しい場合の参考として、ガイドラインの利用条件の章（p.19–30）を案内
+      url: https://opac.lib.ehime-u.ac.jp/SUPPORT/howto-repository/research-data
+      added: "2026-11"
+
+- id: articles
+  name: 論文・記事・講演資料
+  items:
+    - org: 青木学聡
+      title: オープンサイエンスを支える研究データ基盤：1．オープンサイエンスと研究データ管理の動向（情報処理, 2021, 62(5)）
+      date: 2021年
+      where: 参考文献として言及
+      url: http://doi.org/10.20729/00210585
+      note: 活動事例のひとつ。利用事例としては弱い
+      weak: true
+      added: "2025-02"
+    - org: 花﨑佳代子, 松村友花
+      title: 震災文庫25年間の歩みと今後の課題（大学図書館研究, 2021, 117）
+      date: 2021年
+      where: 大学図書館における情報の公開可否判断の重要性に関する文脈で言及
+      url: https://doi.org/10.20722/jcul.2106
+      note: 利用事例としては弱い
+      weak: true
+      added: "2025-02"
+    - org: 科学技術振興機構（JST）
+      title: J-Stage Dataでの研究データ公開を推進するための取組み（J-STAGE NEWS, No.48）
+      date: 2022年
+      where: J-STAGE Data の取組の紹介
+      url: https://www.jstage.jst.go.jp/static/files/ja/J-STAGE_NEWS_NO48.pdf
+      added: "2025-02"
+    - org: 三上絢子（北海道大学附属図書館）
+      title: 研究データ公開に向けたワークフローの検討（学術情報基盤オープンフォーラム2020）
+      date: 2020年
+      where: 研究データ公開のワークフロー検討の講演資料で参照
+      url: https://www.nii.ac.jp/openforum/upload/Contents2_04_Mikami.pdf
+      added: "2026-11"
+    - org: 国立情報学研究所
+      title: 機関リポジトリでエビデンスデータを公開するには何が必要か（学術情報基盤オープンフォーラム2022）
+      date: 2022年
+      where: エビデンスデータの公開判断、権利関係の確認、リポジトリ・利用条件の選択の流れの説明で参照
+      url: https://www.nii.ac.jp/openforum/upload/day3_rcos-koukai_3.pdf
+      added: "2026-11"
+    - org: ジャパンリンクセンター（JaLC）
+      title: J-STAGE Dataの機能拡張 — 研究データの「メタデータの共通項目」対応について（JOSS2023）
+      date: 2023年6月
+      where: J-STAGE Data データポリシーの策定にあたりガイドラインを参考にしたと説明
+      url: https://japanlinkcenter.org/top/doc/JOSS2023_D3_3.pdf
+      added: "2026-11"
