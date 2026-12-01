@@ -97,6 +97,19 @@ ol.steps li::before { content: "Q" counter(q); position: absolute; left: 0; top:
 .badge-new { color: var(--new); border: 1px solid var(--new); }
 .badge-weak { color: var(--muted); border: 1px solid var(--line); }
 
+/* FAQ */
+.faq { max-width: var(--measure); }
+.qa { border-top: 1px solid var(--line); padding: 1.25rem 0; }
+.qa:last-child { border-bottom: 1px solid var(--line); }
+.qa .q { display: flex; gap: .75rem; align-items: baseline; font-size: 1.05rem; line-height: 1.65; margin: 0 0 .6rem; padding: 0; border: 0; }
+.qa .a { display: flex; gap: .75rem; align-items: baseline; }
+.qa .a > div { flex: 1; }
+.qa-mark { flex: none; display: inline-block; min-width: 2.6rem; text-align: center; font-size: .8rem; font-weight: 700; line-height: 1.7; border-radius: 3px; padding: 0 .35rem; color: var(--accent-ink); background: var(--accent); }
+.qa-mark-a { color: var(--accent); background: transparent; border: 1px solid var(--accent); }
+.qa-mark-pending { color: var(--muted); background: transparent; border: 1px solid var(--line); margin-right: .6rem; }
+.pending { list-style: none; padding: 0; }
+.pending li { display: flex; align-items: baseline; }
+
 /* Outputs */
 .refs { padding-left: 1.2rem; }
 .refs li { overflow-wrap: anywhere; }
