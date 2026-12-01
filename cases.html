@@ -1,0 +1,39 @@
+---
+layout: default
+title: ガイドラインの利用事例
+nav: cases
+permalink: /cases/
+---
+{% assign total = 0 %}{% for c in site.data.cases %}{% assign total = total | plus: c.items.size %}{% endfor %}
+<h1>ガイドラインの利用事例</h1>
+
+<p>「<a href="{{ '/guideline/' | relative_url }}">研究データの公開・利用条件指定ガイドライン</a>」を参照・利用している国の文書、大学のポリシーや研究者向け案内、学協会のデータポリシー、論文・講演資料などをまとめています。</p>
+
+<p class="meta">掲載 {{ total }} 件／最終確認日 {{ site.cases_checked }}<br>
+<span class="badge badge-new">追加</span> 2026年11月の調査で加えた事例　<span class="badge badge-weak">言及のみ</span> 参考文献としての言及にとどまる事例</p>
+
+<ul class="toc">
+{% for c in site.data.cases %}<li><a href="#{{ c.id }}">{{ c.name }} <span class="count">{{ c.items.size }}</span></a></li>
+{% endfor %}</ul>
+
+<div class="wide">
+{% for c in site.data.cases %}
+<h2 id="{{ c.id }}">{{ c.name }}</h2>
+<ul class="cases">
+{% for i in c.items %}
+<li class="case">
+<p class="case-org">{{ i.org }}</p>
+<p class="case-title"><a href="{{ i.url }}">{{ i.title }}</a>{% if i.added == "2026-11" %}<span class="badge badge-new">追加</span>{% endif %}{% if i.weak %}<span class="badge badge-weak">言及のみ</span>{% endif %}</p>
+<dl>
+{% if i.date %}<dt>発行</dt><dd>{{ i.date }}</dd>{% endif %}
+<dt>参照箇所</dt><dd>{{ i.where }}</dd>
+{% if i.note %}<dt>備考</dt><dd>{{ i.note }}</dd>{% endif %}
+</dl>
+</li>
+{% endfor %}
+</ul>
+{% endfor %}
+</div>
+
+<h2>事例の情報提供</h2>
+<p>ここに載っていない事例をご存じでしたら、<a href="https://github.com/{{ site.repository }}/issues/new?title=%E5%88%A9%E7%94%A8%E4%BA%8B%E4%BE%8B%E3%81%AE%E6%83%85%E5%A0%B1%E6%8F%90%E4%BE%9B">GitHub の Issue</a> で、機関名、文書名、URL、ガイドラインが参照されている箇所をお知らせください。</p>
