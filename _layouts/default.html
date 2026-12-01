@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'ja' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">本文へスキップ</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-org">研究データ利活用協議会（RDUF）</span>
+        <span class="brand-name">データ共有・公開制度検討部会</span>
+      </a>
+      <nav aria-label="サイト内ナビゲーション">
+        <ul>
+          <li><a href="{{ '/' | relative_url }}"{% if page.nav == 'home' %} aria-current="page"{% endif %}>部会について</a></li>
+          <li><a href="{{ '/guideline/' | relative_url }}"{% if page.nav == 'guideline' %} aria-current="page"{% endif %}>ガイドライン</a></li>
+          <li><a href="{{ '/cases/' | relative_url }}"{% if page.nav == 'cases' %} aria-current="page"{% endif %}>利用事例</a></li>
+          <li><a href="{{ '/outputs/' | relative_url }}"{% if page.nav == 'outputs' %} aria-current="page"{% endif %}>成果・発表</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>研究データ利活用協議会（RDUF）データ共有・公開制度検討部会</p>
+      <p><a href="https://japanlinkcenter.org/rduf/">RDUF ウェブサイト（ジャパンリンクセンター）</a> ／ <a href="https://github.com/{{ site.repository }}">GitHub リポジトリ</a></p>
+    </div>
+  </footer>
+</body>
+</html>
