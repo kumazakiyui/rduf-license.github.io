@@ -1,0 +1,31 @@
+---
+layout: default
+title: 研究データの共有・公開に関するFAQ
+nav: faq
+permalink: /faq/
+---
+<h1>研究データの共有・公開に関するFAQ</h1>
+
+<p>研究データの共有・公開にあたって、よく寄せられる質問とその回答です。部会の議論や「お悩み相談会」で寄せられた質問をもとに、順次回答を追加していきます。</p>
+
+<p class="meta">回答は一般的な考え方を示すものです。個別のデータの扱いは、所属機関の担当部署や契約・規程もあわせて確認してください。</p>
+
+<div class="faq">
+{% for f in site.data.faq %}{% if f.answer != "" %}
+<section class="qa" id="q{{ f.num }}">
+<h2 class="q"><span class="qa-mark">Q{{ f.num }}</span>{{ f.question }}</h2>
+<div class="a"><span class="qa-mark qa-mark-a">A</span><div>{{ f.answer | strip | newline_to_br }}</div></div>
+</section>
+{% endif %}{% endfor %}
+</div>
+
+<h2>回答準備中の質問</h2>
+<p>次の質問は現在回答を準備しています。</p>
+<ul class="pending">
+{% for f in site.data.faq %}{% if f.answer == "" %}<li><span class="qa-mark qa-mark-pending">Q{{ f.num }}</span>{{ f.question }}</li>
+{% endif %}{% endfor %}</ul>
+
+<div class="panel">
+<p><strong>質問を寄せたい方へ</strong><br>
+研究データの共有・公開について知りたいことがあれば、<a href="https://github.com/{{ site.repository }}/issues/new?title=FAQ%E3%81%B8%E3%81%AE%E8%B3%AA%E5%95%8F">GitHub の Issue</a> でお寄せください。</p>
+</div>
