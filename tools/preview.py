@@ -18,7 +18,7 @@ from liquid import Environment
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_preview"
-PAGES = ["index.md", "guideline.md", "cases.html", "outputs.md"]
+PAGES = ["index.md", "guideline.md", "cases.html", "faq.html", "outputs.md"]
 FM = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
 
 
