@@ -1,0 +1,23 @@
+# GitHub Pages / Jekyll 設定
+title: RDUF データ共有・公開制度検討部会
+description: 研究データ利活用協議会（RDUF）データ共有・公開制度検討部会の活動紹介と、「研究データの公開・利用条件指定ガイドライン」の利用事例
+lang: ja
+
+# 組織サイト（https://rduf-license.github.io/）として公開する場合は空のまま。
+# 別名のリポジトリ（例: rduf-license/website）で公開する場合は "/website" のように設定してください。
+url: "https://rduf-license.github.io"
+baseurl: ""
+
+# 事例情報提供（Issue）のリンク先に使用します。リポジトリ名に合わせて変更してください。
+repository: rduf-license/rduf-license.github.io
+
+# 事例一覧の最終確認日（ページに表示）
+cases_checked: "2026-11-27"
+
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - README.md
+  - tools/
+  - _preview/
